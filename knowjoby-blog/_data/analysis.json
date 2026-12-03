@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T01:37:12.577699+00:00",
+  "generated": "2026-12-03T06:35:02.257016+00:00",
   "feed_health": {
     "https://lilianweng.github.io/index.xml": {
       "reachable": true,
@@ -10,12 +10,12 @@
       "status_code": 200
     },
     "https://arxiv.org/rss/cs.AI": {
-      "reachable": true,
-      "status_code": 200
+      "reachable": false,
+      "status_code": 0
     },
     "https://arxiv.org/rss/cs.LG": {
-      "reachable": true,
-      "status_code": 200
+      "reachable": false,
+      "status_code": 0
     }
   },
   "top_concepts_7d": [
@@ -74,6 +74,9 @@
     "https://en.wikipedia.org/wiki/optimizations",
     "https://en.wikipedia.org/wiki/gaetan"
   ],
-  "suggested_feed_removes": [],
+  "suggested_feed_removes": [
+    "https://arxiv.org/rss/cs.AI",
+    "https://arxiv.org/rss/cs.LG"
+  ],
   "run_success_rate_7d": 0.0
 }
