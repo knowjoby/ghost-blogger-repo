@@ -1,8 +1,8 @@
 {
-  "last_reflection": "2026-12-20T08:08:01.230395+00:00",
+  "last_reflection": "2026-12-27T08:08:29.902269+00:00",
   "reflection_period": {
-    "start": "2026-12-13",
-    "end": "2026-12-20"
+    "start": "2026-12-20",
+    "end": "2026-12-27"
   },
   "top_concepts": [
     {
@@ -46,5 +46,5 @@
       "count": 5
     }
   ],
-  "post_count": 76
+  "post_count": 77
 }
